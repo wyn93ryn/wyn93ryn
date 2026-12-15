@@ -1,7 +1,3 @@
----
-feature: thumbnails/external/4d3b31679bc5b603f229795fa419dc89.svg
-thumbnail: thumbnails/external/4d3b31679bc5b603f229795fa419dc89.svg
----
 <div align="center">
 
 # 👋 Hi, I'm wyn93ryn
