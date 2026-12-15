@@ -1,9 +1,13 @@
+---
+feature: thumbnails/external/4d3b31679bc5b603f229795fa419dc89.svg
+thumbnail: thumbnails/external/4d3b31679bc5b603f229795fa419dc89.svg
+---
 <div align="center">
 
 # 👋 Hi, I'm wyn93ryn
 
 **Robotics · Embedded Systems · AI at the Edge**<br>
-I build robot software with ROS 2 and ship it with reproducible Linux and DevOps tooling.
+I build robot software with ROS 2, Gazebo and ship it with reproducible Linux and DevOps tooling.
 
 </div>
 
@@ -11,17 +15,27 @@ I build robot software with ROS 2 and ship it with reproducible Linux and DevOps
 
 ## 🎯 Current Focus
 
+<p align="center">
+  <a href="https://github.com/wyn93ryn/my_bot"><img src="assets/focus/ros2.svg" width="160" alt="ROS 2 robotics"></a>
+  <a href="#-current-focus"><img src="assets/focus/edge-ai.svg" width="160" alt="Embedded and edge AI"></a>
+  <a href="#-current-focus"><img src="assets/focus/devops.svg" width="160" alt="Linux DevOps"></a>
+  <a href="./claude"><img src="assets/focus/claude.svg" width="160" alt="AI-assisted development"></a>
+</p>
+
 - 🤖 **Robotics with ROS 2**: nodes, launch files, and robot bring-up in Python and C++
 - 🔌 **Embedded & edge AI**: running inference on constrained hardware
+	- Odyssey SBC (Seeed Studio)
+	- ESP32 s3 devkit C-type 
+	- Google Coral USB (TPU)
 - 🐧 **Linux DevOps**: Docker images and GitHub Actions for build-and-test pipelines
 - 🧠 **AI-assisted development**: a versioned Claude Code setup (see below)
 
 ## 🗂️ Featured Systems & Repositories
 
-| Repo | What it is | Lang | ⭐ |
-|------|------------|------|----|
-| [my_bot](https://github.com/wyn93ryn/my_bot) | Robot bot project | Python | 0 |
-| [claude/](./claude) | My global Claude Code config (`~/.claude`) | Markdown · JSON · Shell | — |
+| Repo                                         | What it is                                 | Lang                    | ⭐   |
+| -------------------------------------------- | ------------------------------------------ | ----------------------- | --- |
+| [my_bot](https://github.com/wyn93ryn/my_bot) | Robot bot project                          | Python                  | 0   |
+| [claude/](./claude)                          | My global Claude Code config (`~/.claude`) | Markdown · JSON · Shell | —   |
 
 ## ⚙️ Claude Code Global Config
 
